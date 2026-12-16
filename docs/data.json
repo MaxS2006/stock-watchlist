@@ -180,8 +180,8 @@
     "move_maturity": null,
     "pct_below_52wk_high": 33.65292350691715,
     "price": 266.5899963378906,
-    "read_line": "Google is declining amid broader tech sector weakness, with oversold technicals and competitive AI pressures from OpenAI and DeepSeek testing investor confidence.",
-    "rsi": 36.10239896170831,
+    "read_line": "Google is caught in a broader tech sell-off with weakened momentum, while AI competition concerns dominate headlines despite positive infrastructure partnership developments.",
+    "rsi": 36.102399003796684,
     "rsi_label": "neutral",
     "signal": {
       "class": "mixed",
@@ -192,7 +192,7 @@
       "up": 1
     },
     "symbol": "GOOGL",
-    "volume_ratio": 0.8922685363209175,
+    "volume_ratio": 0.785148375245972,
     "weekly_pct": -7.35360683305278,
     "weighted_signal": {
       "class": "bullish",
@@ -202,7 +202,7 @@
     }
   },
   "flagged": [],
-  "generated_at": "2026-12-15T10:42:09.479493+00:00",
+  "generated_at": "2026-12-16T06:25:31.847119+00:00",
   "market_overview": [
     {
       "daily_pct": -1.114433154650295,
@@ -247,7 +247,7 @@
       "symbol": "XLE"
     }
   ],
-  "next_sync_at": "2026-12-15T10:57:09.479493+00:00",
+  "next_sync_at": "2026-12-16T06:40:31.847119+00:00",
   "notable_movers": [
     {
       "daily_pct": -8.39733299809851,
@@ -292,7 +292,7 @@
   ],
   "regime": {
     "label": "downtrend",
-    "pct_vs_ma": -4.894781855044872
+    "pct_vs_ma": -4.894782052936816
   },
   "stocks": [
     {
@@ -474,8 +474,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 7.215371925207677,
       "price": 332.6700134277344,
-      "read_line": "Apple is declining alongside the broader tech sector amid profit-taking, with weakening momentum but no company-specific catalyst driving the move.",
-      "rsi": 36.299919018034686,
+      "read_line": "Apple is down modestly on sector-wide weakness while facing headwinds from AI competition and affordable smartphone market pressure.",
+      "rsi": 36.299918993072815,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -486,7 +486,7 @@
         "up": 1
       },
       "symbol": "AAPL",
-      "volume_ratio": 1.1107750904046276,
+      "volume_ratio": 0.9353355354915521,
       "weekly_pct": -4.804549429945844,
       "weighted_signal": {
         "class": "bullish",
@@ -497,9 +497,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 55.319148936170215,
-        "correct": 26,
-        "resolved": 47
+        "accuracy_pct": 54.347826086956516,
+        "correct": 25,
+        "resolved": 46
       },
       "breadth": "sector",
       "candles": [
@@ -674,12 +674,12 @@
       "move_maturity": {
         "label": "Fresh",
         "score": 0,
-        "sentence": "Fresh signal \u2014 just turned positive today. Nothing here suggests the move has already run far. This looks early-stage based on positioning so far, not a prediction of what happens next."
+        "sentence": "Fresh signal \u2014 just turned positive yesterday. Nothing here suggests the move has already run far. This looks early-stage based on positioning so far, not a prediction of what happens next."
       },
       "pct_below_52wk_high": 22.81087331809825,
       "price": 428.19000244140625,
-      "read_line": "MSFT is down sharply alongside the broader sector with oversold technicals, while headlines highlight competitive AI dynamics favoring Nvidia and other players over Microsoft.",
-      "rsi": 29.124643393172818,
+      "read_line": "MSFT is down sharply on sector weakness with oversold technicals, while facing skepticism about AI's near-term productivity payoff despite massive spending.",
+      "rsi": 29.12464338461892,
       "rsi_label": "oversold",
       "signal": {
         "class": "bullish",
@@ -690,7 +690,7 @@
         "up": 2
       },
       "symbol": "MSFT",
-      "volume_ratio": 0.9830274415046996,
+      "volume_ratio": 1.1062211584511004,
       "weekly_pct": -6.624943715809392,
       "weighted_signal": {
         "class": "bullish",
@@ -878,8 +878,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 33.65292350691715,
       "price": 266.5899963378906,
-      "read_line": "Google is declining amid broader tech sector weakness, with oversold technicals and competitive AI pressures from OpenAI and DeepSeek testing investor confidence.",
-      "rsi": 36.10239896170831,
+      "read_line": "Google is caught in a broader tech sell-off with weakened momentum, while AI competition concerns dominate headlines despite positive infrastructure partnership developments.",
+      "rsi": 36.102399003796684,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -890,7 +890,7 @@
         "up": 1
       },
       "symbol": "GOOGL",
-      "volume_ratio": 0.8922685363209175,
+      "volume_ratio": 0.785148375245972,
       "weekly_pct": -7.35360683305278,
       "weighted_signal": {
         "class": "bullish",
@@ -1078,8 +1078,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 10.823178446392824,
       "price": 253.27999877929688,
-      "read_line": "Amazon is consolidating near its 50-day average on light volume while analysts favor it and Nvidia extends favorable AI chip payment terms.",
-      "rsi": 47.45753068745151,
+      "read_line": "Amazon trades near its 50-day average with neutral momentum while expanding delivery capabilities and facing competitive cloud pressure from Nvidia's improved financing offers.",
+      "rsi": 47.45753071904277,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1090,7 +1090,7 @@
         "up": 1
       },
       "symbol": "AMZN",
-      "volume_ratio": 0.8937330361566287,
+      "volume_ratio": 0.8596858603608878,
       "weekly_pct": -0.7756780420545052,
       "weighted_signal": {
         "class": "bullish",
@@ -1278,8 +1278,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 48.24545315282269,
       "price": 123.62000274658203,
-      "read_line": "NVDA is down sharply amid sector-wide weakness, trading well below its 50-day average on light volume while facing AI chip supply concerns and broader market risk reassessment.",
-      "rsi": 31.122997661316404,
+      "read_line": "NVDA is down sharply amid sector-wide weakness, trading well below its 50-day average on light volume while analysts debate its valuation amid mixed sentiment.",
+      "rsi": 31.122997658229778,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1290,7 +1290,7 @@
         "up": 1
       },
       "symbol": "NVDA",
-      "volume_ratio": 0.6184955523144878,
+      "volume_ratio": 0.8843851826464078,
       "weekly_pct": -5.53984308176482,
       "weighted_signal": {
         "class": "bullish",
@@ -1478,8 +1478,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 25.98799630310456,
       "price": 362.57000732421875,
-      "read_line": "Tesla rallied 3.8% today despite broader market weakness, though it remains below its 50-day average amid mixed sentiment on FSD expansion and policy headwinds.",
-      "rsi": 43.97271461981356,
+      "read_line": "Tesla is consolidating after a strong day while trading below its 50-day average, with positive FSD regulatory progress in Europe offsetting broader market weakness.",
+      "rsi": 43.97271445858834,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1490,7 +1490,7 @@
         "up": 1
       },
       "symbol": "TSLA",
-      "volume_ratio": 1.251476310202662,
+      "volume_ratio": 0.8644661415773557,
       "weekly_pct": -1.507657249425412,
       "weighted_signal": {
         "class": "bullish",
@@ -1678,8 +1678,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 15.168168804138535,
       "price": 659.1400146484375,
-      "read_line": "META is consolidating near recent highs with neutral momentum amid mixed AI competitive signals and analyst optimism about its 2027 positioning.",
-      "rsi": 54.59823304133538,
+      "read_line": "Meta is consolidating near recent highs on mixed sentiment as AI productivity debates continue amid analyst optimism about its cash flow trajectory.",
+      "rsi": 54.59823298683797,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1690,7 +1690,7 @@
         "up": 1
       },
       "symbol": "META",
-      "volume_ratio": 1.0731033198744713,
+      "volume_ratio": 0.7711155335565014,
       "weekly_pct": 1.390085405633572,
       "weighted_signal": {
         "class": "bullish",
@@ -1856,7 +1856,7 @@
           "lean": "pos"
         },
         {
-          "label": "Vol: 1.9x avg",
+          "label": "Vol: 1.8x avg",
           "lean": "neg"
         },
         {
@@ -1878,8 +1878,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 19.065340389907764,
       "price": 294.0899963378906,
-      "read_line": "JPM is down sharply on sector-wide selling with oversold technicals, while headlines mix routine research coverage with legal/reputational concerns about account closures.",
-      "rsi": 25.39806929720332,
+      "read_line": "JPM is declining alongside broader financial sector weakness, with oversold technicals and elevated volume suggesting a sharp selloff rather than fundamental deterioration.",
+      "rsi": 25.398069414942412,
       "rsi_label": "oversold",
       "signal": {
         "class": "mixed",
@@ -1890,7 +1890,7 @@
         "up": 2
       },
       "symbol": "JPM",
-      "volume_ratio": 1.9031279014319813,
+      "volume_ratio": 1.8173003729339001,
       "weekly_pct": -6.572845327416347,
       "weighted_signal": {
         "class": "bullish",
@@ -2078,8 +2078,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 8.719411003162609,
       "price": 259.5400085449219,
-      "read_line": "JNJ is consolidating after raising its long-term outlook, with modest weakness offset by positive pipeline data and leadership transitions.",
-      "rsi": 40.238773959187725,
+      "read_line": "JNJ is moderately weakened by pipeline concerns and sector headwinds, trading below its 50-day average with neutral momentum.",
+      "rsi": 40.238774078339446,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2090,7 +2090,7 @@
         "up": 1
       },
       "symbol": "JNJ",
-      "volume_ratio": 1.075666051157715,
+      "volume_ratio": 0.9929791242800672,
       "weekly_pct": -3.1241816291950846,
       "weighted_signal": {
         "class": "bullish",
@@ -2278,8 +2278,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 10.481463164055684,
       "price": 697.4299926757812,
-      "read_line": "SPY is experiencing a broad market pullback with moderating momentum, while investors seek defensive alternatives amid uncertainty about rate policy and AI spending sustainability.",
-      "rsi": 34.107293428078194,
+      "read_line": "SPY is down sharply on sector-wide selling with oversold technicals, while market commentary debates whether recent gains have left investors unprepared for volatility.",
+      "rsi": 34.10729346831245,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2290,7 +2290,7 @@
         "up": 1
       },
       "symbol": "SPY",
-      "volume_ratio": 0.8489380346199842,
+      "volume_ratio": 1.2289209349089207,
       "weekly_pct": -3.2878527735304095,
       "weighted_signal": {
         "class": "bullish",
