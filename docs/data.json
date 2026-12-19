@@ -3,9 +3,9 @@
   "checks_per_day": 36,
   "featured_mover": {
     "accuracy": {
-      "accuracy_pct": 54.166666666666664,
-      "correct": 26,
-      "resolved": 48
+      "accuracy_pct": 53.191489361702125,
+      "correct": 25,
+      "resolved": 47
     },
     "breadth": "specific",
     "candles": [
@@ -146,7 +146,7 @@
         "c": 393.33,
         "h": 393.82,
         "l": 374.59,
-        "o": 375.49,
+        "o": 375.46,
         "t": "2026-12-18"
       }
     ],
@@ -158,8 +158,8 @@
         "lean": "neutral"
       },
       {
-        "label": "Vol: avg",
-        "lean": "neutral"
+        "label": "Vol: 1.6x avg",
+        "lean": "pos"
       },
       {
         "label": "Above 50d avg",
@@ -184,7 +184,7 @@
     },
     "pct_below_52wk_high": 19.519984913865102,
     "price": 393.3299865722656,
-    "read_line": "Tesla is rising on analyst optimism despite robotaxi concerns, with elevated volume suggesting conviction but neutral momentum indicating consolidation.",
+    "read_line": "Tesla has recovered from earlier losses on strong weekly momentum and elevated volume, with analysts citing growth opportunities in expanding EV markets globally.",
     "rsi": 55.325315221136215,
     "rsi_label": "neutral",
     "signal": {
@@ -192,21 +192,21 @@
       "down": 0,
       "icon": "\u25b2",
       "label": "LEANS POSITIVE",
-      "neutral": 3,
-      "up": 2
+      "neutral": 2,
+      "up": 3
     },
     "symbol": "TSLA",
-    "volume_ratio": 1.4976882378823237,
+    "volume_ratio": 1.5838959881714256,
     "weekly_pct": 12.6471264559695,
     "weighted_signal": {
       "class": "bullish",
       "icon": "\u25b2",
       "label": "LEANS POSITIVE",
-      "score": 0.1911
+      "score": 0.2023
     }
   },
   "flagged": [],
-  "generated_at": "2026-12-18T21:47:42.534687+00:00",
+  "generated_at": "2026-12-19T00:54:42.448520+00:00",
   "market_overview": [
     {
       "daily_pct": 1.147203580937314,
@@ -251,7 +251,7 @@
       "symbol": "XLE"
     }
   ],
-  "next_sync_at": "2026-12-18T22:02:42.534687+00:00",
+  "next_sync_at": "2026-12-19T01:09:42.448520+00:00",
   "notable_movers": [
     {
       "daily_pct": -6.645099773798872,
@@ -296,14 +296,14 @@
   ],
   "regime": {
     "label": "downtrend",
-    "pct_vs_ma": -0.8898820698666774
+    "pct_vs_ma": -0.8898818638090346
   },
   "stocks": [
     {
       "accuracy": {
-        "accuracy_pct": 54.166666666666664,
-        "correct": 26,
-        "resolved": 48
+        "accuracy_pct": 55.10204081632652,
+        "correct": 27,
+        "resolved": 49
       },
       "breadth": "sector",
       "candles": [
@@ -456,7 +456,7 @@
           "lean": "neutral"
         },
         {
-          "label": "Vol: 2.9x avg",
+          "label": "Vol: 3.3x avg",
           "lean": "pos"
         },
         {
@@ -478,8 +478,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 5.795726636932159,
       "price": 337.760009765625,
-      "read_line": "Apple is up today on sector momentum with elevated volume, but remains slightly below its 50-day average amid Vision Pro scaling concerns and mixed 2027 outlook questions.",
-      "rsi": 45.39307448105505,
+      "read_line": "Apple is up today on supply chain optimism while remaining slightly below its 50-day average, with neutral momentum and elevated volume suggesting sector-wide strength.",
+      "rsi": 45.39307448110176,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -490,7 +490,7 @@
         "up": 1
       },
       "symbol": "AAPL",
-      "volume_ratio": 2.9421486391561325,
+      "volume_ratio": 3.2891339411848093,
       "weekly_pct": -0.2628035278014556,
       "weighted_signal": {
         "class": "bullish",
@@ -501,9 +501,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 54.347826086956516,
+        "accuracy_pct": 53.191489361702125,
         "correct": 25,
-        "resolved": 46
+        "resolved": 47
       },
       "breadth": "sector",
       "candles": [
@@ -656,7 +656,7 @@
           "lean": "neutral"
         },
         {
-          "label": "Vol: 2.1x avg",
+          "label": "Vol: 2.2x avg",
           "lean": "pos"
         },
         {
@@ -678,8 +678,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 18.491643991915208,
       "price": 452.1499938964844,
-      "read_line": "Microsoft is rebounding on sector-wide strength and AI infrastructure optimism, though it remains below its 50-day average with neutral momentum indicators.",
-      "rsi": 43.230528513896665,
+      "read_line": "MSFT is rising on sector momentum with elevated volume while trading below its 50-day average, amid positive long-term forecasts for its AI and industrial hardware initiatives.",
+      "rsi": 43.23052851733418,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -690,7 +690,7 @@
         "up": 1
       },
       "symbol": "MSFT",
-      "volume_ratio": 2.1423997977210254,
+      "volume_ratio": 2.1822871746877364,
       "weekly_pct": 2.782385063417748,
       "weighted_signal": {
         "class": "bullish",
@@ -701,9 +701,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 53.333333333333336,
+        "accuracy_pct": 51.61290322580645,
         "correct": 16,
-        "resolved": 30
+        "resolved": 31
       },
       "breadth": "sector",
       "candles": [
@@ -856,8 +856,8 @@
           "lean": "neutral"
         },
         {
-          "label": "Vol: avg",
-          "lean": "neutral"
+          "label": "Vol: 1.5x avg",
+          "lean": "pos"
         },
         {
           "label": "Below 50d avg",
@@ -878,32 +878,32 @@
       "move_maturity": null,
       "pct_below_52wk_high": 29.695842874557115,
       "price": 282.489990234375,
-      "read_line": "Google is consolidating near recent highs amid sector-wide strength, with neutral momentum and upcoming AI competitive dynamics potentially influencing near-term direction.",
-      "rsi": 49.48312699699734,
+      "read_line": "Google is recovering modestly within a broad sector rally, though it remains slightly below its 50-day trend with neutral momentum indicators.",
+      "rsi": 49.4831269904878,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
         "down": 1,
-        "icon": "\u25c6",
-        "label": "NOTHING COMPELLING",
-        "neutral": 4,
-        "up": 0
+        "icon": "\u26a0",
+        "label": "MIXED SIGNALS",
+        "neutral": 3,
+        "up": 1
       },
       "symbol": "GOOGL",
-      "volume_ratio": 1.4855788719075997,
+      "volume_ratio": 1.5132933334580612,
       "weekly_pct": 5.073455019974058,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
         "label": "LEANS POSITIVE",
-        "score": 0.1764
+        "score": 0.1876
       }
     },
     {
       "accuracy": {
-        "accuracy_pct": 33.33333333333333,
+        "accuracy_pct": 34.04255319148936,
         "correct": 16,
-        "resolved": 48
+        "resolved": 47
       },
       "breadth": "sector",
       "candles": [
@@ -1056,7 +1056,7 @@
           "lean": "neutral"
         },
         {
-          "label": "Vol: 1.8x avg",
+          "label": "Vol: 2.1x avg",
           "lean": "pos"
         },
         {
@@ -1078,11 +1078,11 @@
       "move_maturity": {
         "label": "Fresh",
         "score": 1,
-        "sentence": "Fresh signal \u2014 just turned positive today, up 5% this week. This looks early-stage based on positioning so far, not a prediction of what happens next."
+        "sentence": "Fresh signal \u2014 just turned positive yesterday, up 5% this week. This looks early-stage based on positioning so far, not a prediction of what happens next."
       },
       "pct_below_52wk_high": 6.915000665644687,
       "price": 264.3800048828125,
-      "read_line": "Amazon is rising with broad sector momentum amid regulatory headwinds around delivery costs and strategic AI investments that haven't yet generated profitable cash.",
+      "read_line": "Amazon is rising with the broader tech sector amid ongoing debate about AI infrastructure spending sustainability and capital requirements.",
       "rsi": 57.079372409534166,
       "rsi_label": "neutral",
       "signal": {
@@ -1094,7 +1094,7 @@
         "up": 2
       },
       "symbol": "AMZN",
-      "volume_ratio": 1.8165287747440202,
+      "volume_ratio": 2.056010406134558,
       "weekly_pct": 4.750586600958573,
       "weighted_signal": {
         "class": "bullish",
@@ -1282,8 +1282,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 40.877066764687505,
       "price": 141.22000122070312,
-      "read_line": "NVDA is recovering from an oversold level amid broad chip sector strength, though it remains below its 50-day trend and faces volatility typical of AI hardware plays.",
-      "rsi": 46.13989805535922,
+      "read_line": "NVDA has rebounded this week amid broad sector strength, but remains well below its 50-day average with neutral momentum, while headlines suggest chip-sector attention is fragmenting.",
+      "rsi": 46.13989806603037,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1294,7 +1294,7 @@
         "up": 0
       },
       "symbol": "NVDA",
-      "volume_ratio": 1.0444525609480542,
+      "volume_ratio": 1.135732716060932,
       "weekly_pct": 10.734731100482591,
       "weighted_signal": {
         "class": "bullish",
@@ -1305,9 +1305,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 54.166666666666664,
-        "correct": 26,
-        "resolved": 48
+        "accuracy_pct": 53.191489361702125,
+        "correct": 25,
+        "resolved": 47
       },
       "breadth": "specific",
       "candles": [
@@ -1448,7 +1448,7 @@
           "c": 393.33,
           "h": 393.82,
           "l": 374.59,
-          "o": 375.49,
+          "o": 375.46,
           "t": "2026-12-18"
         }
       ],
@@ -1460,8 +1460,8 @@
           "lean": "neutral"
         },
         {
-          "label": "Vol: avg",
-          "lean": "neutral"
+          "label": "Vol: 1.6x avg",
+          "lean": "pos"
         },
         {
           "label": "Above 50d avg",
@@ -1486,7 +1486,7 @@
       },
       "pct_below_52wk_high": 19.519984913865102,
       "price": 393.3299865722656,
-      "read_line": "Tesla is rising on analyst optimism despite robotaxi concerns, with elevated volume suggesting conviction but neutral momentum indicating consolidation.",
+      "read_line": "Tesla has recovered from earlier losses on strong weekly momentum and elevated volume, with analysts citing growth opportunities in expanding EV markets globally.",
       "rsi": 55.325315221136215,
       "rsi_label": "neutral",
       "signal": {
@@ -1494,24 +1494,24 @@
         "down": 0,
         "icon": "\u25b2",
         "label": "LEANS POSITIVE",
-        "neutral": 3,
-        "up": 2
+        "neutral": 2,
+        "up": 3
       },
       "symbol": "TSLA",
-      "volume_ratio": 1.4976882378823237,
+      "volume_ratio": 1.5838959881714256,
       "weekly_pct": 12.6471264559695,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
         "label": "LEANS POSITIVE",
-        "score": 0.1911
+        "score": 0.2023
       }
     },
     {
       "accuracy": {
-        "accuracy_pct": 58.97435897435898,
-        "correct": 23,
-        "resolved": 39
+        "accuracy_pct": 60.0,
+        "correct": 24,
+        "resolved": 40
       },
       "breadth": "sector",
       "candles": [
@@ -1686,8 +1686,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 8.305842499912021,
       "price": 712.4600219726562,
-      "read_line": "META is rising with sector momentum on AI optimism, though it faces regulatory headwinds and debate over whether AI benefits consumers more than shareholders.",
-      "rsi": 64.96476316613041,
+      "read_line": "Meta is rallying with the broader tech sector on AI-focused advertising optimism, though momentum indicators suggest it's approaching overbought territory.",
+      "rsi": 64.96476316613177,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1698,7 +1698,7 @@
         "up": 1
       },
       "symbol": "META",
-      "volume_ratio": 1.2350997286925418,
+      "volume_ratio": 1.2525193450477858,
       "weekly_pct": 3.733904972968006,
       "weighted_signal": {
         "class": "bullish",
@@ -1709,9 +1709,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 33.33333333333333,
+        "accuracy_pct": 32.6530612244898,
         "correct": 16,
-        "resolved": 48
+        "resolved": 49
       },
       "breadth": "sector",
       "candles": [
@@ -1886,8 +1886,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 16.27477068596676,
       "price": 304.2300109863281,
-      "read_line": "JPM is up modestly on sector-wide strength with elevated volume, though it remains below its 50-day average and shows neutral momentum.",
-      "rsi": 40.788291066680095,
+      "read_line": "JPM is recovering modestly within a broader sector decline, with neutral momentum and elevated trading activity ahead of fourth-quarter earnings.",
+      "rsi": 40.78829106936903,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1898,7 +1898,7 @@
         "up": 1
       },
       "symbol": "JPM",
-      "volume_ratio": 1.691288508089712,
+      "volume_ratio": 1.7115292241848543,
       "weekly_pct": 0.4390944591099204,
       "weighted_signal": {
         "class": "bullish",
@@ -2064,7 +2064,7 @@
           "lean": "neutral"
         },
         {
-          "label": "Vol: 1.8x avg",
+          "label": "Vol: 1.9x avg",
           "lean": "pos"
         },
         {
@@ -2086,8 +2086,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 10.629152492746051,
       "price": 254.11000061035156,
-      "read_line": "JNJ is trading slightly lower within a broad sector decline, showing neutral momentum while maintaining its dividend appeal amid a clinical trial delay at a subsidiary.",
-      "rsi": 36.41206468395511,
+      "read_line": "JNJ is down modestly in a sector-wide decline with neutral momentum, while pharma's AI ambitions and a delayed trial face investor scrutiny.",
+      "rsi": 36.41206470054391,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2098,7 +2098,7 @@
         "up": 1
       },
       "symbol": "JNJ",
-      "volume_ratio": 1.8415697900299364,
+      "volume_ratio": 1.8942881190955374,
       "weekly_pct": -1.6906569909607854,
       "weighted_signal": {
         "class": "bullish",
@@ -2264,8 +2264,8 @@
           "lean": "neutral"
         },
         {
-          "label": "Vol: avg",
-          "lean": "neutral"
+          "label": "Vol: 1.6x avg",
+          "lean": "pos"
         },
         {
           "label": "Below 50d avg",
@@ -2286,25 +2286,25 @@
       "move_maturity": null,
       "pct_below_52wk_high": 6.635948404538141,
       "price": 727.3900146484375,
-      "read_line": "SPY is up modestly on broad market strength with neutral momentum, trading slightly below its 50-day average amid elevated volume and mixed macro signals.",
-      "rsi": 51.478733621824546,
+      "read_line": "SPY is rising on broad market optimism about year-end buybacks and potential rate cuts, though it remains slightly below its 50-day average with neutral momentum.",
+      "rsi": 51.478733621876984,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
         "down": 1,
-        "icon": "\u25c6",
-        "label": "NOTHING COMPELLING",
-        "neutral": 4,
-        "up": 0
+        "icon": "\u26a0",
+        "label": "MIXED SIGNALS",
+        "neutral": 3,
+        "up": 1
       },
       "symbol": "SPY",
-      "volume_ratio": 1.470187956409347,
+      "volume_ratio": 1.6089684117125824,
       "weekly_pct": 3.1334681208580766,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
         "label": "LEANS POSITIVE",
-        "score": 0.1764
+        "score": 0.1876
       }
     }
   ],
