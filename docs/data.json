@@ -146,7 +146,7 @@
         "c": 141.44,
         "h": 145.93,
         "l": 140.19,
-        "o": 145.01,
+        "o": 145.02,
         "t": "2026-12-21"
       }
     ],
@@ -180,8 +180,8 @@
     "move_maturity": null,
     "pct_below_52wk_high": 40.78496141579298,
     "price": 141.44000244140625,
-    "read_line": "Nvidia is consolidating after a strong weekly gain while facing sector-wide pressure, with leadership reassurance amid mixed institutional sentiment and competitor outperformance.",
-    "rsi": 46.28737171049988,
+    "read_line": "NVDA recovered modestly this week despite trading below its 50-day average on light volume, while sector headwinds from AI competition and export regulation concerns persist.",
+    "rsi": 46.2873717105458,
     "rsi_label": "neutral",
     "signal": {
       "class": "mixed",
@@ -192,7 +192,7 @@
       "up": 0
     },
     "symbol": "NVDA",
-    "volume_ratio": 0.7014179696095705,
+    "volume_ratio": 0.7060728157805084,
     "weekly_pct": 14.415142613574261,
     "weighted_signal": {
       "class": "bullish",
@@ -202,7 +202,7 @@
     }
   },
   "flagged": [],
-  "generated_at": "2026-12-21T21:36:15.828992+00:00",
+  "generated_at": "2026-12-22T02:50:43.716814+00:00",
   "market_overview": [
     {
       "daily_pct": 0.5622796213788094,
@@ -211,7 +211,7 @@
       "symbol": "SPY"
     },
     {
-      "daily_pct": 0.013271251965252728,
+      "daily_pct": 0.18780837466792155,
       "label": "Nasdaq",
       "price": 677.99,
       "symbol": "QQQ"
@@ -223,31 +223,31 @@
       "symbol": "DIA"
     },
     {
-      "daily_pct": 0.1901658390116636,
+      "daily_pct": 0.34282187412076287,
       "label": "Tech",
       "price": 168.59,
       "symbol": "XLK"
     },
     {
-      "daily_pct": 0.07284814357767473,
+      "daily_pct": 0.46255219343180487,
       "label": "Financials",
       "price": 54.95,
       "symbol": "XLF"
     },
     {
-      "daily_pct": 0.011235830833125286,
+      "daily_pct": 0.41393187437205475,
       "label": "Healthcare",
       "price": 178.06,
       "symbol": "XLV"
     },
     {
-      "daily_pct": 0.8326394776894839,
+      "daily_pct": 1.5053959689242735,
       "label": "Energy",
       "price": 60.55,
       "symbol": "XLE"
     }
   ],
-  "next_sync_at": "2026-12-21T21:51:15.828992+00:00",
+  "next_sync_at": "2026-12-22T03:05:43.716814+00:00",
   "notable_movers": [
     {
       "daily_pct": -4.579511662048238,
@@ -292,7 +292,7 @@
   ],
   "regime": {
     "label": "downtrend",
-    "pct_vs_ma": -0.054688193149321995
+    "pct_vs_ma": -0.05468848487221747
   },
   "stocks": [
     {
@@ -439,8 +439,8 @@
         {
           "c": 342.01,
           "h": 342.59,
-          "l": 336.11,
-          "o": 336.21,
+          "l": 336.0,
+          "o": 336.2,
           "t": "2026-12-21"
         }
       ],
@@ -474,8 +474,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 4.610363804692612,
       "price": 342.010009765625,
-      "read_line": "Apple is consolidating after recent gains with neutral momentum amid sector-wide moves, while missing AI narrative headlines that benefit peers like Microsoft and Palantir.",
-      "rsi": 49.41674802559527,
+      "read_line": "Apple is trading slightly above its 50-day average with neutral momentum amid sector-wide gains, while management monetizes AI features and navigates competitive pressures.",
+      "rsi": 49.416748025595865,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -486,7 +486,7 @@
         "up": 0
       },
       "symbol": "AAPL",
-      "volume_ratio": 0.7621940249993807,
+      "volume_ratio": 0.7823876497861324,
       "weekly_pct": 2.8075858841781494,
       "weighted_signal": {
         "class": "bullish",
@@ -497,9 +497,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 53.191489361702125,
-        "correct": 25,
-        "resolved": 47
+        "accuracy_pct": 54.166666666666664,
+        "correct": 26,
+        "resolved": 48
       },
       "breadth": "sector",
       "candles": [
@@ -640,7 +640,7 @@
           "c": 458.76,
           "h": 465.74,
           "l": 458.32,
-          "o": 460.44,
+          "o": 460.55,
           "t": "2026-12-21"
         }
       ],
@@ -674,8 +674,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 17.300067006503703,
       "price": 458.760009765625,
-      "read_line": "Microsoft is up on the week amid broad tech sector strength, though it trades below its 50-day average with neutral momentum and below-average volume.",
-      "rsi": 46.089371985622286,
+      "read_line": "Microsoft is up on sector momentum while trading below its 50-day average, with headlines focused on AI safety concerns and regulatory scrutiny rather than earnings catalysts.",
+      "rsi": 46.08937198566565,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -686,7 +686,7 @@
         "up": 0
       },
       "symbol": "MSFT",
-      "volume_ratio": 0.891752099831058,
+      "volume_ratio": 0.9438211265358755,
       "weekly_pct": 7.139355694882663,
       "weighted_signal": {
         "class": "bullish",
@@ -839,8 +839,8 @@
         {
           "c": 290.16,
           "h": 296.69,
-          "l": 288.5,
-          "o": 294.46,
+          "l": 288.48,
+          "o": 294.53,
           "t": "2026-12-21"
         }
       ],
@@ -874,8 +874,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 27.78698292263349,
       "price": 290.1600036621094,
-      "read_line": "Google is rallying with the broader market on positive holiday sentiment, though it remains slightly below its 50-day average with neutral momentum indicators.",
-      "rsi": 54.24125562759801,
+      "read_line": "Google rallied on AI competitiveness news amid sector-wide strength, though price remains slightly below its 50-day average with neutral momentum indicators.",
+      "rsi": 54.24125562751233,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -886,7 +886,7 @@
         "up": 0
       },
       "symbol": "GOOGL",
-      "volume_ratio": 0.9749453525178957,
+      "volume_ratio": 0.9813624240709172,
       "weekly_pct": 8.841294740236554,
       "weighted_signal": {
         "class": "bullish",
@@ -1040,7 +1040,7 @@
           "c": 269.62,
           "h": 270.2,
           "l": 267.03,
-          "o": 268.06,
+          "o": 267.86,
           "t": "2026-12-21"
         }
       ],
@@ -1074,7 +1074,7 @@
       "move_maturity": null,
       "pct_below_52wk_high": 5.070063535489822,
       "price": 269.6199951171875,
-      "read_line": "Amazon is rising on nuclear energy deal news within a broader sector rally, with neutral momentum and below-average trading volume.",
+      "read_line": "Amazon is rising with the broader AI rally on moderate volume, up 5% from its 50-day average with neutral momentum indicators.",
       "rsi": 60.69240858115453,
       "rsi_label": "neutral",
       "signal": {
@@ -1086,7 +1086,7 @@
         "up": 1
       },
       "symbol": "AMZN",
-      "volume_ratio": 0.870186497281637,
+      "volume_ratio": 0.9132426028409181,
       "weekly_pct": 6.4513567658885576,
       "weighted_signal": {
         "class": "bullish",
@@ -1240,7 +1240,7 @@
           "c": 141.44,
           "h": 145.93,
           "l": 140.19,
-          "o": 145.01,
+          "o": 145.02,
           "t": "2026-12-21"
         }
       ],
@@ -1274,8 +1274,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 40.78496141579298,
       "price": 141.44000244140625,
-      "read_line": "Nvidia is consolidating after a strong weekly gain while facing sector-wide pressure, with leadership reassurance amid mixed institutional sentiment and competitor outperformance.",
-      "rsi": 46.28737171049988,
+      "read_line": "NVDA recovered modestly this week despite trading below its 50-day average on light volume, while sector headwinds from AI competition and export regulation concerns persist.",
+      "rsi": 46.2873717105458,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1286,7 +1286,7 @@
         "up": 0
       },
       "symbol": "NVDA",
-      "volume_ratio": 0.7014179696095705,
+      "volume_ratio": 0.7060728157805084,
       "weekly_pct": 14.415142613574261,
       "weighted_signal": {
         "class": "bullish",
@@ -1440,7 +1440,7 @@
           "c": 391.54,
           "h": 406.2,
           "l": 391.31,
-          "o": 401.52,
+          "o": 401.61,
           "t": "2026-12-21"
         }
       ],
@@ -1474,7 +1474,7 @@
       "move_maturity": null,
       "pct_below_52wk_high": 19.886235806404176,
       "price": 391.5400085449219,
-      "read_line": "Tesla is rallying on FSD progress and regulatory wins, though today's pullback and below-average volume suggest consolidation after the 8% weekly gain.",
+      "read_line": "TSLA is consolidating near its 50-day average with neutral momentum while market attention shifts toward competitors' autonomy developments and SpaceX news.",
       "rsi": 54.61416491856408,
       "rsi_label": "neutral",
       "signal": {
@@ -1486,7 +1486,7 @@
         "up": 1
       },
       "symbol": "TSLA",
-      "volume_ratio": 0.6984056417390397,
+      "volume_ratio": 0.7190681536976871,
       "weekly_pct": 7.990181381660028,
       "weighted_signal": {
         "class": "bullish",
@@ -1674,8 +1674,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 7.0149778041435615,
       "price": 722.489990234375,
-      "read_line": "Meta is rallying with the tech sector on AI optimism and analyst upgrades, though moderating volume suggests the move may lack conviction.",
-      "rsi": 66.6521231773482,
+      "read_line": "Meta is rallying with the AI-focused tech sector on optimism about its AI infrastructure investments, though it faces pressure to monetize these costly bets quickly.",
+      "rsi": 66.65212324197627,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1686,7 +1686,7 @@
         "up": 1
       },
       "symbol": "META",
-      "volume_ratio": 0.879939092299077,
+      "volume_ratio": 0.8850963329072004,
       "weekly_pct": 9.61100436600351,
       "weighted_signal": {
         "class": "bullish",
@@ -1874,8 +1874,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 15.806929409172024,
       "price": 305.92999267578125,
-      "read_line": "JPM is trading slightly up on sector momentum while sitting below its 50-day average, with recent headlines focused on the bank's research calls rather than company fundamentals.",
-      "rsi": 42.60065316236238,
+      "read_line": "JPMorgan is tracking with broader banking sector strength after favorable Fed capital rule news, though the stock remains slightly below its 50-day average with neutral momentum.",
+      "rsi": 42.60065316448282,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1886,7 +1886,7 @@
         "up": 0
       },
       "symbol": "JPM",
-      "volume_ratio": 0.9440771840437008,
+      "volume_ratio": 1.034664169247044,
       "weekly_pct": 4.025977246872153,
       "weighted_signal": {
         "class": "bullish",
@@ -2038,7 +2038,7 @@
         },
         {
           "c": 254.43,
-          "h": 255.46,
+          "h": 255.47,
           "l": 251.55,
           "o": 252.79,
           "t": "2026-12-21"
@@ -2074,8 +2074,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 10.516610829630244,
       "price": 254.42999267578125,
-      "read_line": "JNJ is declining with the broader sector while maintaining modest dividend appeal, though recent partner drug delays and weak trading volume suggest cautious investor sentiment.",
-      "rsi": 36.96429740121525,
+      "read_line": "JNJ is experiencing sector-wide weakness with RSI suggesting potential oversold conditions, while media focus remains on its dividend appeal rather than fundamental developments.",
+      "rsi": 36.964297401214054,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2086,7 +2086,7 @@
         "up": 0
       },
       "symbol": "JNJ",
-      "volume_ratio": 0.6584076099767082,
+      "volume_ratio": 0.6591097304352839,
       "weekly_pct": -1.9688740467372567,
       "weighted_signal": {
         "class": "bullish",
@@ -2274,8 +2274,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 5.804876630200273,
       "price": 731.47998046875,
-      "read_line": "SPY is consolidating near its 50-day average with neutral momentum amid broad market strength, while headline debates question large-cap index dominance.",
-      "rsi": 54.014695658510384,
+      "read_line": "The S&P 500 is rallying on AI enthusiasm with modest momentum, trading slightly below its 50-day average on lighter volume.",
+      "rsi": 54.01469565910177,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2286,7 +2286,7 @@
         "up": 0
       },
       "symbol": "SPY",
-      "volume_ratio": 0.7412104335559061,
+      "volume_ratio": 0.7875728114881045,
       "weekly_pct": 5.224152645053891,
       "weighted_signal": {
         "class": "bullish",
