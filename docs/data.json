@@ -180,8 +180,8 @@
     "move_maturity": null,
     "pct_below_52wk_high": 15.88135557787883,
     "price": 466.6300048828125,
-    "read_line": "Microsoft is rising on AI-driven growth fundamentals with strong demand, though it trades below its 50-day average on light volume suggesting cautious sentiment.",
-    "rsi": 49.79481478179749,
+    "read_line": "MSFT is rising with the broader AI sector on strong demand tailwinds, though it's trading below its 50-day average on light volume and neutral momentum.",
+    "rsi": 49.79481478179752,
     "rsi_label": "neutral",
     "signal": {
       "class": "mixed",
@@ -192,7 +192,7 @@
       "up": 0
     },
     "symbol": "MSFT",
-    "volume_ratio": 0.2572909216034378,
+    "volume_ratio": 0.2587330943514302,
     "weekly_pct": 6.245444424726297,
     "weighted_signal": {
       "class": "mixed",
@@ -202,7 +202,7 @@
     }
   },
   "flagged": [],
-  "generated_at": "2026-12-24T19:28:11.470182+00:00",
+  "generated_at": "2026-12-24T23:42:24.643318+00:00",
   "market_overview": [
     {
       "daily_pct": 0.7883527596668015,
@@ -247,7 +247,7 @@
       "symbol": "XLE"
     }
   ],
-  "next_sync_at": "2026-12-24T19:43:11.470182+00:00",
+  "next_sync_at": "2026-12-24T23:57:24.643318+00:00",
   "notable_movers": [
     {
       "daily_pct": 2.7920085220960273,
@@ -292,7 +292,7 @@
   ],
   "regime": {
     "label": "uptrend",
-    "pct_vs_ma": 1.007069531596512
+    "pct_vs_ma": 1.0070694895348096
   },
   "stocks": [
     {
@@ -474,8 +474,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 3.58955620306318,
       "price": 345.6700134277344,
-      "read_line": "Apple is trading near its 50-day average on sector-wide momentum with neutral momentum indicators and light volume, while analysts maintain bullish AI-driven outlooks.",
-      "rsi": 53.082266774997,
+      "read_line": "Apple is trading near its 50-day average on sector-wide momentum with neutral technicals, while analysts highlight its AI infrastructure positioning and financing innovation as growth drivers.",
+      "rsi": 53.08226677490893,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -486,7 +486,7 @@
         "up": 1
       },
       "symbol": "AAPL",
-      "volume_ratio": 0.28484141576052024,
+      "volume_ratio": 0.2858325827330281,
       "weekly_pct": 5.153165782028579,
       "weighted_signal": {
         "class": "mixed",
@@ -674,8 +674,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 15.88135557787883,
       "price": 466.6300048828125,
-      "read_line": "Microsoft is rising on AI-driven growth fundamentals with strong demand, though it trades below its 50-day average on light volume suggesting cautious sentiment.",
-      "rsi": 49.79481478179749,
+      "read_line": "MSFT is rising with the broader AI sector on strong demand tailwinds, though it's trading below its 50-day average on light volume and neutral momentum.",
+      "rsi": 49.79481478179752,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -686,7 +686,7 @@
         "up": 0
       },
       "symbol": "MSFT",
-      "volume_ratio": 0.2572909216034378,
+      "volume_ratio": 0.2587330943514302,
       "weekly_pct": 6.245444424726297,
       "weighted_signal": {
         "class": "mixed",
@@ -874,8 +874,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 27.10258192161196,
       "price": 292.9100036621094,
-      "read_line": "Google is tracking with its sector while drawing analyst optimism about AI chip potential, though current trading remains subdued on light volume.",
-      "rsi": 56.018781933103305,
+      "read_line": "Google is modestly up on sector-wide AI momentum, but low volume and neutral technicals suggest limited conviction behind the move.",
+      "rsi": 56.018781973185796,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -886,7 +886,7 @@
         "up": 1
       },
       "symbol": "GOOGL",
-      "volume_ratio": 0.369968040709724,
+      "volume_ratio": 0.3719934492592788,
       "weekly_pct": 4.640607891985746,
       "weighted_signal": {
         "class": "mixed",
@@ -1074,7 +1074,7 @@
       "move_maturity": null,
       "pct_below_52wk_high": 3.4539813879513694,
       "price": 274.2099914550781,
-      "read_line": "Amazon is drifting higher with modest sector momentum while facing competitive headwinds in emerging commerce infrastructure despite regulatory tailwinds.",
+      "read_line": "Amazon is rising with its sector amid modest volume, trading above its 50-day average with neutral momentum as regulatory headwinds ease.",
       "rsi": 63.692707996968025,
       "rsi_label": "neutral",
       "signal": {
@@ -1086,7 +1086,7 @@
         "up": 1
       },
       "symbol": "AMZN",
-      "volume_ratio": 0.3264335926657066,
+      "volume_ratio": 0.3278434125462864,
       "weekly_pct": 5.697104882459738,
       "weighted_signal": {
         "class": "mixed",
@@ -1274,8 +1274,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 40.62168491333805,
       "price": 141.8300018310547,
-      "read_line": "Nvidia is recovering modestly from a 15% pullback on sector-wide momentum, though volume remains light and technicals show neutral positioning without immediate catalysts.",
-      "rsi": 47.44193218822388,
+      "read_line": "NVDA is consolidating near its 50-day average on sector-wide weakness while AI market attention shifts toward adjacent opportunities like memory supply and alternative chip solutions.",
+      "rsi": 47.441932195762746,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1286,7 +1286,7 @@
         "up": 0
       },
       "symbol": "NVDA",
-      "volume_ratio": 0.4174166753705576,
+      "volume_ratio": 0.42373252182704696,
       "weekly_pct": 2.9469386896181646,
       "weighted_signal": {
         "class": "mixed",
@@ -1474,7 +1474,7 @@
       "move_maturity": null,
       "pct_below_52wk_high": 17.186812224191264,
       "price": 393.5199890136719,
-      "read_line": "Tesla is modestly up on the week amid neutral technicals and low volume, with recent headlines highlighting Cybercab deliveries representing progress on autonomous vehicle commercialization.",
+      "read_line": "Tesla's modest gains amid low volume reflect enthusiasm over Cybercab delivery and efficiency claims, though no near-term catalyst suggests consolidation.",
       "rsi": 55.273580801087455,
       "rsi_label": "neutral",
       "signal": {
@@ -1486,7 +1486,7 @@
         "up": 1
       },
       "symbol": "TSLA",
-      "volume_ratio": 0.39241797187869837,
+      "volume_ratio": 0.39519552122962315,
       "weekly_pct": 4.651222054397951,
       "weighted_signal": {
         "class": "mixed",
@@ -1674,8 +1674,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 5.161683491611827,
       "price": 736.8900146484375,
-      "read_line": "META is up solidly on sector momentum with neutral technicals, though low volume suggests caution and recent headlines hint at competitive AI chip concerns.",
-      "rsi": 68.7487693498772,
+      "read_line": "META is up on sector momentum despite low volume and overbought technicals, while headlines highlight AI competition from Google and Apple gaining investor attention.",
+      "rsi": 68.74876941856853,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1686,7 +1686,7 @@
         "up": 1
       },
       "symbol": "META",
-      "volume_ratio": 0.36327743154481945,
+      "volume_ratio": 0.3649313184020601,
       "weekly_pct": 4.701623675674541,
       "weighted_signal": {
         "class": "mixed",
@@ -1874,8 +1874,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 14.274042699576444,
       "price": 311.5,
-      "read_line": "JPM is consolidating with modest gains amid sector-wide banking moves, but weak volume and below-average price suggest investors are cautiously awaiting clearer directional catalysts.",
-      "rsi": 48.658919214328456,
+      "read_line": "JPM is flat despite sector-wide strength, trading below its 50-day average on light volume as banking headlines focus on deal economics and cost pressures.",
+      "rsi": 48.65891921388435,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1886,7 +1886,7 @@
         "up": 0
       },
       "symbol": "JPM",
-      "volume_ratio": 0.23976570175238182,
+      "volume_ratio": 0.2462733383974824,
       "weekly_pct": 3.522767138095137,
       "weighted_signal": {
         "class": "mixed",
@@ -2074,8 +2074,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 9.345439097631704,
       "price": 257.760009765625,
-      "read_line": "JNJ is consolidating near its 50-day average on low volume amid sector-wide softness, with headlines highlighting dividend appeal and litigation risk considerations.",
-      "rsi": 43.14745324857074,
+      "read_line": "JNJ is trading slightly below its 50-day average on light volume amid sector-wide weakness, with neutral momentum and media focus on its dividend appeal.",
+      "rsi": 43.14745324864672,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2086,7 +2086,7 @@
         "up": 0
       },
       "symbol": "JNJ",
-      "volume_ratio": 0.18228057681706222,
+      "volume_ratio": 0.18523395838141277,
       "weekly_pct": 1.9136531835045563,
       "weighted_signal": {
         "class": "mixed",
@@ -2274,8 +2274,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 4.678109867619053,
       "price": 740.22998046875,
-      "read_line": "SPY is drifting higher in modest volume during the seasonal \"Santa Claus Rally\" period with neutral momentum and no immediate catalysts.",
-      "rsi": 57.49276938538955,
+      "read_line": "SPY is modestly higher on broad market strength with neutral momentum, though low volume and mixed economic signals suggest caution about sustainability.",
+      "rsi": 57.492769385385465,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2286,7 +2286,7 @@
         "up": 1
       },
       "symbol": "SPY",
-      "volume_ratio": 0.5079107894490994,
+      "volume_ratio": 0.5138211398526507,
       "weekly_pct": 3.268253568323365,
       "weighted_signal": {
         "class": "mixed",
