@@ -180,8 +180,8 @@
     "move_maturity": null,
     "pct_below_52wk_high": 15.88135557787883,
     "price": 466.6300048828125,
-    "read_line": "MSFT is up modestly on sector momentum with neutral technicals, while headlines highlight both AI opportunity concerns and potential cybersecurity acquisition prospects.",
-    "rsi": 49.794814781791466,
+    "read_line": "MSFT has gained modestly on sector momentum with neutral technicals and low volume, while valuation questions persist amid AI infrastructure uncertainty.",
+    "rsi": 49.79481478011258,
     "rsi_label": "neutral",
     "signal": {
       "class": "mixed",
@@ -202,7 +202,7 @@
     }
   },
   "flagged": [],
-  "generated_at": "2026-12-25T19:15:20.381739+00:00",
+  "generated_at": "2026-12-25T23:27:14.762400+00:00",
   "market_overview": [
     {
       "daily_pct": 0.7883527596668015,
@@ -247,7 +247,7 @@
       "symbol": "XLE"
     }
   ],
-  "next_sync_at": "2026-12-25T19:30:20.381739+00:00",
+  "next_sync_at": "2026-12-25T23:42:14.762400+00:00",
   "notable_movers": [
     {
       "daily_pct": 2.7920085220960273,
@@ -474,8 +474,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 3.58955620306318,
       "price": 345.6700134277344,
-      "read_line": "Apple is trading near its 50-day average on sector-wide strength with neutral momentum, while market attention focuses on its local AI potential and tech's outsized market concentration.",
-      "rsi": 53.08226677490893,
+      "read_line": "Apple is flat against its 50-day trend on light volume amid sector-wide tech weakness, with market concentration concerns weighing on large-cap valuations.",
+      "rsi": 53.082266768528484,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -674,8 +674,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 15.88135557787883,
       "price": 466.6300048828125,
-      "read_line": "MSFT is up modestly on sector momentum with neutral technicals, while headlines highlight both AI opportunity concerns and potential cybersecurity acquisition prospects.",
-      "rsi": 49.794814781791466,
+      "read_line": "MSFT has gained modestly on sector momentum with neutral technicals and low volume, while valuation questions persist amid AI infrastructure uncertainty.",
+      "rsi": 49.79481478011258,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -874,8 +874,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 27.10258192161196,
       "price": 292.9100036621094,
-      "read_line": "Google is trading slightly up on sector momentum with neutral technicals, while market discussion focuses on its AI investments and potential acquisition capacity.",
-      "rsi": 56.01878193323149,
+      "read_line": "Google is up modestly on sector-wide momentum with neutral technicals, while headlines suggest potential acquisition activity and strategic partnerships.",
+      "rsi": 56.018781933103305,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1074,7 +1074,7 @@
       "move_maturity": null,
       "pct_below_52wk_high": 3.4539813879513694,
       "price": 274.2099914550781,
-      "read_line": "Amazon is trading higher in a broad sector rally with moderate momentum, while AI investment narratives continue drawing comparisons to competitors.",
+      "read_line": "Amazon is up modestly on holiday retail optimism with neutral momentum, but low volume suggests conviction isn't yet widespread.",
       "rsi": 63.692707996968025,
       "rsi_label": "neutral",
       "signal": {
@@ -1274,8 +1274,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 40.62168491333805,
       "price": 141.8300018310547,
-      "read_line": "NVDA is consolidating near neutral technicals after a recent rally, while media debate centers on AI software valuations versus semiconductor positioning.",
-      "rsi": 47.441932188273604,
+      "read_line": "NVDA is flat amid sector-wide tech weakness, trading 15% below its 50-day average on low volume while market volatility has sharply declined.",
+      "rsi": 47.44193219575765,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1474,7 +1474,7 @@
       "move_maturity": null,
       "pct_below_52wk_high": 17.186812224191264,
       "price": 393.5199890136719,
-      "read_line": "Tesla is consolidating near its 50-day average after a week-long rally, with neutral momentum amid mixed sentiment around FSD progress and regulatory uncertainty.",
+      "read_line": "Tesla is consolidating near recent highs on light volume after a week-long rally, with sentiment mixed between FSD optimism and competitive pressures from GM.",
       "rsi": 55.273580801087455,
       "rsi_label": "neutral",
       "signal": {
@@ -1674,8 +1674,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 5.161683491611827,
       "price": 736.8900146484375,
-      "read_line": "META is up on sector-wide momentum with moderate volume, while headlines debate AI spending sustainability and competitive valuation pressures.",
-      "rsi": 68.7487693498772,
+      "read_line": "META is rallying with the sector on solid technicals, though low volume and overbought RSI suggest caution as AI competition intensifies.",
+      "rsi": 68.74876934987367,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1874,8 +1874,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 14.274042699576444,
       "price": 311.5,
-      "read_line": "JPM is trading slightly higher amid sector-wide weakness, with low volume and neutral momentum suggesting consolidation rather than conviction.",
-      "rsi": 48.65891921433278,
+      "read_line": "JPM is tracking sector-wide weakness despite modest daily gains, trading below its 50-day average on light volume while the bank sector faces headwinds.",
+      "rsi": 48.65891921433197,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2074,8 +2074,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 9.345439097631704,
       "price": 257.760009765625,
-      "read_line": "JNJ is trading slightly below its 50-day average on low volume amid sector-wide movement, while media focuses on its dividend reliability for long-term investors.",
-      "rsi": 43.14745324850674,
+      "read_line": "JNJ is trading slightly below its 50-day average on light volume amid sector-wide weakness, while media debate intensifies around its dividend sustainability and long-term value.",
+      "rsi": 43.147453252841245,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2274,8 +2274,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 4.678109867619053,
       "price": 740.22998046875,
-      "read_line": "SPY is drifting higher on broad market strength with modest volume and neutral momentum, while financial media focuses on longer-term wealth and sector themes rather than immediate catalysts.",
-      "rsi": 57.492769384019525,
+      "read_line": "SPY is up modestly on light volume with neutral momentum amid broad market gains, while strategists debate whether recent strength can sustain against recession concerns.",
+      "rsi": 57.49276938500727,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
