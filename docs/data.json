@@ -1,160 +1,160 @@
 {
-  "best_performer": "AMZN",
+  "best_performer": "JNJ",
   "checks_per_day": 36,
   "featured_mover": {
     "accuracy": {
-      "accuracy_pct": 34.69387755102041,
-      "correct": 17,
-      "resolved": 49
+      "accuracy_pct": 38.0,
+      "correct": 19,
+      "resolved": 50
     },
-    "breadth": "sector",
+    "breadth": "specific",
     "candles": [
       {
-        "c": 258.74,
-        "h": 261.19,
-        "l": 255.63,
-        "o": 256.69,
-        "t": "2026-11-30"
-      },
-      {
-        "c": 262.48,
-        "h": 262.96,
-        "l": 251.11,
-        "o": 254.2,
+        "c": 265.81,
+        "h": 273.11,
+        "l": 265.71,
+        "o": 271.6,
         "t": "2026-12-01"
       },
       {
-        "c": 262.47,
-        "h": 267.0,
-        "l": 260.89,
-        "o": 264.95,
+        "c": 267.53,
+        "h": 271.07,
+        "l": 266.8,
+        "o": 267.2,
         "t": "2026-12-02"
       },
       {
-        "c": 258.78,
-        "h": 260.96,
-        "l": 255.18,
-        "o": 258.13,
+        "c": 264.38,
+        "h": 267.48,
+        "l": 262.61,
+        "o": 266.74,
         "t": "2026-12-03"
       },
       {
-        "c": 254.52,
-        "h": 259.43,
-        "l": 252.33,
-        "o": 255.93,
+        "c": 268.29,
+        "h": 271.12,
+        "l": 266.0,
+        "o": 269.17,
         "t": "2026-12-04"
       },
       {
-        "c": 255.26,
-        "h": 257.85,
-        "l": 254.15,
-        "o": 255.83,
+        "c": 267.91,
+        "h": 270.93,
+        "l": 266.86,
+        "o": 270.35,
         "t": "2026-12-07"
       },
       {
-        "c": 259.43,
-        "h": 261.56,
-        "l": 255.66,
-        "o": 256.85,
+        "c": 267.84,
+        "h": 270.77,
+        "l": 265.01,
+        "o": 265.31,
         "t": "2026-12-08"
       },
       {
-        "c": 257.55,
-        "h": 260.8,
-        "l": 254.09,
-        "o": 259.67,
+        "c": 266.58,
+        "h": 268.1,
+        "l": 263.12,
+        "o": 267.27,
         "t": "2026-12-09"
       },
       {
-        "c": 249.89,
-        "h": 258.53,
-        "l": 249.19,
-        "o": 254.77,
+        "c": 257.19,
+        "h": 265.4,
+        "l": 256.7,
+        "o": 264.31,
         "t": "2026-12-10"
       },
       {
-        "c": 252.39,
-        "h": 255.9,
-        "l": 250.6,
-        "o": 251.09,
+        "c": 258.48,
+        "h": 261.89,
+        "l": 257.04,
+        "o": 257.58,
         "t": "2026-12-11"
       },
       {
-        "c": 253.28,
-        "h": 256.49,
-        "l": 250.69,
-        "o": 253.02,
+        "c": 259.54,
+        "h": 262.1,
+        "l": 253.52,
+        "o": 256.06,
         "t": "2026-12-14"
       },
       {
-        "c": 250.87,
-        "h": 259.52,
-        "l": 250.82,
-        "o": 257.91,
+        "c": 255.67,
+        "h": 260.0,
+        "l": 254.6,
+        "o": 260.0,
         "t": "2026-12-15"
       },
       {
-        "c": 250.29,
-        "h": 251.8,
-        "l": 245.56,
-        "o": 249.81,
+        "c": 253.5,
+        "h": 256.48,
+        "l": 251.34,
+        "o": 253.03,
         "t": "2026-12-16"
       },
       {
-        "c": 259.43,
-        "h": 260.3,
-        "l": 253.87,
-        "o": 254.8,
+        "c": 252.92,
+        "h": 253.29,
+        "l": 249.91,
+        "o": 252.52,
         "t": "2026-12-17"
       },
       {
-        "c": 264.38,
-        "h": 266.71,
-        "l": 258.89,
-        "o": 260.9,
+        "c": 254.11,
+        "h": 256.03,
+        "l": 251.32,
+        "o": 252.88,
         "t": "2026-12-18"
       },
       {
-        "c": 269.62,
-        "h": 270.2,
-        "l": 267.03,
-        "o": 267.86,
+        "c": 254.43,
+        "h": 255.47,
+        "l": 251.55,
+        "o": 252.79,
         "t": "2026-12-21"
       },
       {
-        "c": 272.83,
-        "h": 273.02,
-        "l": 269.88,
-        "o": 270.8,
+        "c": 254.42,
+        "h": 258.9,
+        "l": 254.17,
+        "o": 257.2,
         "t": "2026-12-22"
       },
       {
-        "c": 273.24,
-        "h": 273.5,
-        "l": 270.01,
-        "o": 273.1,
+        "c": 256.17,
+        "h": 256.41,
+        "l": 254.42,
+        "o": 256.07,
         "t": "2026-12-23"
       },
       {
-        "c": 274.21,
-        "h": 275.6,
-        "l": 273.15,
-        "o": 274.66,
+        "c": 257.76,
+        "h": 257.89,
+        "l": 256.24,
+        "o": 257.0,
         "t": "2026-12-24"
       },
       {
-        "c": 274.04,
-        "h": 274.95,
-        "l": 271.91,
-        "o": 272.15,
+        "c": 259.13,
+        "h": 260.74,
+        "l": 257.71,
+        "o": 258.11,
         "t": "2026-12-28"
+      },
+      {
+        "c": 259.51,
+        "h": 259.66,
+        "l": 257.77,
+        "o": 258.19,
+        "t": "2026-12-29"
       }
     ],
-    "daily_pct": -0.06199004976231769,
+    "daily_pct": 0.1447150051842078,
     "earnings_text": "No earnings soon",
     "factors": [
       {
-        "label": "RSI 63",
+        "label": "RSI 46",
         "lean": "neutral"
       },
       {
@@ -162,11 +162,11 @@
         "lean": "neutral"
       },
       {
-        "label": "Above 50d avg",
-        "lean": "pos"
+        "label": "Below 50d avg",
+        "lean": "neg"
       },
       {
-        "label": "Sector-wide dip",
+        "label": "Stock-specific move",
         "lean": "pos"
       },
       {
@@ -175,128 +175,124 @@
       }
     ],
     "flagged": false,
-    "ma50_pct": 6.182569300842928,
-    "monthly_pct": 12.11390449469766,
-    "move_maturity": {
-      "label": "Extended",
-      "score": 2,
-      "sentence": "This move looks extended \u2014 up 12% this month, only 3.5% below its 52-week high. This reflects how far the move has already run and how long the signal has held \u2014 not a prediction of what happens next."
-    },
-    "pct_below_52wk_high": 3.513830312932514,
-    "price": 274.0400085449219,
-    "read_line": "Amazon is trading near its 50-day highs on sector momentum with modest volume, while facing operational headwinds around satellite delays and AI shopping limitations.",
-    "rsi": 63.47735249242251,
+    "ma50_pct": -2.701658517903198,
+    "monthly_pct": -5.809228091722648,
+    "move_maturity": null,
+    "pct_below_52wk_high": 8.731721840756794,
+    "price": 259.5050048828125,
+    "read_line": "JNJ trades near its 50-day average with neutral momentum while resolving a major talc liability and pursuing growth opportunities.",
+    "rsi": 46.283152001471024,
     "rsi_label": "neutral",
     "signal": {
-      "class": "bullish",
-      "down": 0,
-      "icon": "\u25b2",
-      "label": "LEANS POSITIVE",
+      "class": "mixed",
+      "down": 1,
+      "icon": "\u26a0",
+      "label": "MIXED SIGNALS",
       "neutral": 3,
-      "up": 2
+      "up": 1
     },
-    "symbol": "AMZN",
-    "volume_ratio": 0.5187126741127054,
-    "weekly_pct": 3.6538329237081335,
+    "symbol": "JNJ",
+    "volume_ratio": 0.2473843576025713,
+    "weekly_pct": 1.9946595736055026,
     "weighted_signal": {
       "class": "bullish",
       "icon": "\u25b2",
       "label": "LEANS POSITIVE",
-      "score": 0.1003
+      "score": 0.1137
     }
   },
   "flagged": [],
-  "generated_at": "2026-12-28T23:16:40.728457+00:00",
+  "generated_at": "2026-12-29T20:41:22.590537+00:00",
   "market_overview": [
     {
-      "daily_pct": -0.2228987507181771,
+      "daily_pct": -0.3080268029761435,
       "label": "S&P 500",
-      "price": 738.58,
+      "price": 736.3,
       "symbol": "SPY"
     },
     {
-      "daily_pct": -0.31873037126431536,
+      "daily_pct": -0.5604924541759669,
       "label": "Nasdaq",
-      "price": 678.67,
+      "price": 674.87,
       "symbol": "QQQ"
     },
     {
-      "daily_pct": -0.08919434089549642,
+      "daily_pct": -0.00991663908513132,
       "label": "Dow",
-      "price": 504.08,
+      "price": 504.03,
       "symbol": "DIA"
     },
     {
-      "daily_pct": -0.13129698251886948,
+      "daily_pct": -0.597585766633348,
       "label": "Tech",
-      "price": 167.34,
+      "price": 166.34,
       "symbol": "XLK"
     },
     {
-      "daily_pct": -0.21390184518475713,
+      "daily_pct": -0.017860524499753692,
       "label": "Financials",
-      "price": 55.98,
+      "price": 55.97,
       "symbol": "XLF"
     },
     {
-      "daily_pct": -0.0716275220871145,
+      "daily_pct": 0.1902405343764898,
       "label": "Healthcare",
-      "price": 181.35,
+      "price": 181.7,
       "symbol": "XLV"
     },
     {
-      "daily_pct": 0.35437725437663986,
+      "daily_pct": 1.3081901306371566,
       "label": "Energy",
-      "price": 62.3,
+      "price": 63.12,
       "symbol": "XLE"
     }
   ],
-  "next_sync_at": "2026-12-28T23:31:40.728457+00:00",
+  "next_sync_at": "2026-12-29T20:56:22.590537+00:00",
   "notable_movers": [
     {
-      "daily_pct": 3.84249623387867,
-      "price": 185.93,
-      "symbol": "LRCX"
-    },
-    {
-      "daily_pct": 2.6717323850825747,
-      "price": 162.17,
-      "symbol": "TGT"
-    },
-    {
-      "daily_pct": 2.4005588561603117,
-      "price": 58.44,
-      "symbol": "INTC"
-    },
-    {
-      "daily_pct": 2.27993381252828,
-      "price": 141.76,
-      "symbol": "KLAC"
-    },
-    {
-      "daily_pct": 2.174644212024964,
-      "price": 303.99,
-      "symbol": "AMAT"
-    },
-    {
-      "daily_pct": -1.9410211706798635,
-      "price": 117.71,
-      "symbol": "ORCL"
-    },
-    {
-      "daily_pct": -1.8324356583280563,
-      "price": 746.26,
+      "daily_pct": -4.635117305338699,
+      "price": 711.67,
       "symbol": "MU"
     },
     {
-      "daily_pct": 1.6592814843943537,
-      "price": 213.21,
-      "symbol": "CVX"
+      "daily_pct": -3.1301326983109776,
+      "price": 58.96,
+      "symbol": "UBER"
+    },
+    {
+      "daily_pct": -2.468669132846422,
+      "price": 181.34,
+      "symbol": "LRCX"
+    },
+    {
+      "daily_pct": -2.42442032762502,
+      "price": 296.62,
+      "symbol": "AMAT"
+    },
+    {
+      "daily_pct": -2.3064982956097557,
+      "price": 63.11,
+      "symbol": "NFLX"
+    },
+    {
+      "daily_pct": 2.197427266533308,
+      "price": 135.1,
+      "symbol": "CSCO"
+    },
+    {
+      "daily_pct": -2.0856357574966045,
+      "price": 115.25,
+      "symbol": "ORCL"
+    },
+    {
+      "daily_pct": -1.8076299380296672,
+      "price": 148.84,
+      "symbol": "BKNG"
     }
   ],
   "regime": {
     "label": "uptrend",
-    "pct_vs_ma": 0.7270645992318151
+    "pct_vs_ma": 0.36049241719115527
   },
   "stocks": [
     {
@@ -307,13 +303,6 @@
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 354.0,
-          "h": 359.44,
-          "l": 352.11,
-          "o": 359.05,
-          "t": "2026-11-30"
-        },
         {
           "c": 351.19,
           "h": 351.72,
@@ -443,12 +432,19 @@
         {
           "c": 343.76,
           "h": 347.99,
-          "l": 342.71,
-          "o": 346.89,
+          "l": 342.7,
+          "o": 346.92,
           "t": "2026-12-28"
+        },
+        {
+          "c": 343.3,
+          "h": 345.17,
+          "l": 341.63,
+          "o": 344.31,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -0.5525511580161059,
+      "daily_pct": -0.13236475358316982,
       "earnings_text": "No earnings soon",
       "factors": [
         {
@@ -473,13 +469,13 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": -0.5393864675216107,
-      "monthly_pct": -3.3241400677758373,
+      "ma50_pct": -0.6716452272258883,
+      "monthly_pct": -4.2491815434962295,
       "move_maturity": null,
-      "pct_below_52wk_high": 4.122273226711622,
-      "price": 343.760009765625,
-      "read_line": "Apple is trading near its 50-day average on sector-wide weakness with neutral momentum, while analysts debate whether its premium valuation remains justified.",
-      "rsi": 51.01078307934983,
+      "pct_below_52wk_high": 4.2491815434962295,
+      "price": 343.30499267578125,
+      "read_line": "Apple is consolidating near its 50-day average on sector-wide weakness while headlines highlight its AI positioning and chip strategy advantages.",
+      "rsi": 50.50513798009713,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -490,8 +486,8 @@
         "up": 1
       },
       "symbol": "AAPL",
-      "volume_ratio": 0.5253438030663512,
-      "weekly_pct": 1.7764092333380315,
+      "volume_ratio": 0.3029727078589084,
+      "weekly_pct": 0.3786388916054489,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -507,13 +503,6 @@
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 487.2,
-          "h": 495.9,
-          "l": 485.79,
-          "o": 494.0,
-          "t": "2026-11-30"
-        },
         {
           "c": 475.46,
           "h": 484.8,
@@ -646,9 +635,16 @@
           "l": 461.62,
           "o": 465.92,
           "t": "2026-12-28"
+        },
+        {
+          "c": 461.89,
+          "h": 465.27,
+          "l": 459.31,
+          "o": 465.16,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -0.6214760872937579,
+      "daily_pct": -0.3978610779964207,
       "earnings_text": "No earnings soon",
       "factors": [
         {
@@ -673,13 +669,13 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": -6.061511763626997,
-      "monthly_pct": -5.347699075608822,
+      "ma50_pct": -6.183846339468562,
+      "monthly_pct": -6.282843858053417,
       "move_maturity": null,
-      "pct_below_52wk_high": 16.404132837917977,
-      "price": 463.7300109863281,
-      "read_line": "Microsoft is consolidating after recent strength on positive Azure and earnings news, trading below its 50-day average on sector-wide weakness and light volume.",
-      "rsi": 48.453868191222384,
+      "pct_below_52wk_high": 16.736728256169496,
+      "price": 461.885009765625,
+      "read_line": "Microsoft is trading slightly below its 50-day average on sector-wide weakness with neutral momentum, amid broader tech concerns about AI competition and regulatory headwinds.",
+      "rsi": 47.57605909731107,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -690,8 +686,8 @@
         "up": 1
       },
       "symbol": "MSFT",
-      "volume_ratio": 0.4059999011116818,
-      "weekly_pct": 2.5611007953468845,
+      "volume_ratio": 0.2723647728124055,
+      "weekly_pct": 0.681184046882492,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -707,13 +703,6 @@
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 294.93,
-          "h": 295.77,
-          "l": 278.09,
-          "o": 278.25,
-          "t": "2026-11-30"
-        },
         {
           "c": 299.75,
           "h": 301.45,
@@ -844,15 +833,22 @@
           "c": 290.16,
           "h": 291.13,
           "l": 287.11,
-          "o": 289.26,
+          "o": 289.3,
           "t": "2026-12-28"
+        },
+        {
+          "c": 286.18,
+          "h": 290.39,
+          "l": 284.55,
+          "o": 289.37,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -0.9388549266389354,
+      "daily_pct": -1.3716607858065917,
       "earnings_text": "No earnings soon",
       "factors": [
         {
-          "label": "RSI 54",
+          "label": "RSI 51",
           "lean": "neutral"
         },
         {
@@ -873,13 +869,13 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": -0.3853914360799234,
-      "monthly_pct": 6.328755073085647,
+      "ma50_pct": -1.3851292150176224,
+      "monthly_pct": 4.160883373261013,
       "move_maturity": null,
-      "pct_below_52wk_high": 27.78698292263349,
-      "price": 290.1600036621094,
-      "read_line": "Google is caught in a sector-wide tech decline today with neutral momentum, while facing scrutiny over its Gemini AI moderation policies.",
-      "rsi": 53.72484826492145,
+      "pct_below_52wk_high": 28.777500560131546,
+      "price": 286.17999267578125,
+      "read_line": "Google is down modestly alongside the tech sector, with neutral momentum and low volume, while facing competitive AI pricing pressure from OpenAI.",
+      "rsi": 50.50163596295327,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -890,8 +886,8 @@
         "up": 1
       },
       "symbol": "GOOGL",
-      "volume_ratio": 0.4839467561703052,
-      "weekly_pct": 2.715145206161377,
+      "volume_ratio": 0.47271517899441307,
+      "weekly_pct": -1.3716607858065917,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -901,19 +897,12 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 34.69387755102041,
-        "correct": 17,
-        "resolved": 49
+        "accuracy_pct": 33.33333333333333,
+        "correct": 16,
+        "resolved": 48
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 258.74,
-          "h": 261.19,
-          "l": 255.63,
-          "o": 256.69,
-          "t": "2026-11-30"
-        },
         {
           "c": 262.48,
           "h": 262.96,
@@ -1043,12 +1032,19 @@
         {
           "c": 274.04,
           "h": 274.95,
-          "l": 271.91,
-          "o": 272.15,
+          "l": 271.9,
+          "o": 272.14,
           "t": "2026-12-28"
+        },
+        {
+          "c": 273.86,
+          "h": 274.63,
+          "l": 272.37,
+          "o": 273.25,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -0.06199004976231769,
+      "daily_pct": -0.06750749993624539,
       "earnings_text": "No earnings soon",
       "factors": [
         {
@@ -1073,17 +1069,17 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": 6.182569300842928,
-      "monthly_pct": 12.11390449469766,
+      "ma50_pct": 5.915090794778729,
+      "monthly_pct": 7.766022449370746,
       "move_maturity": {
-        "label": "Extended",
-        "score": 2,
-        "sentence": "This move looks extended \u2014 up 12% this month, only 3.5% below its 52-week high. This reflects how far the move has already run and how long the signal has held \u2014 not a prediction of what happens next."
+        "label": "Fresh",
+        "score": 1,
+        "sentence": "Fresh signal \u2014 just turned positive yesterday, only 3.6% below its 52-week high. This looks early-stage based on positioning so far, not a prediction of what happens next."
       },
-      "pct_below_52wk_high": 3.513830312932514,
-      "price": 274.0400085449219,
-      "read_line": "Amazon is trading near its 50-day highs on sector momentum with modest volume, while facing operational headwinds around satellite delays and AI shopping limitations.",
-      "rsi": 63.47735249242251,
+      "pct_below_52wk_high": 3.5789657138724973,
+      "price": 273.8550109863281,
+      "read_line": "AMZN is up moderately on sector-wide AI enthusiasm but trading on light volume with neutral momentum, while broader market attention remains fixated on mega-cap tech capex competition.",
+      "rsi": 63.22679185705909,
       "rsi_label": "neutral",
       "signal": {
         "class": "bullish",
@@ -1094,8 +1090,8 @@
         "up": 2
       },
       "symbol": "AMZN",
-      "volume_ratio": 0.5187126741127054,
-      "weekly_pct": 3.6538329237081335,
+      "volume_ratio": 0.3233175130302819,
+      "weekly_pct": 1.5707350885826994,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -1105,19 +1101,12 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 52.083333333333336,
+        "accuracy_pct": 51.02040816326531,
         "correct": 25,
-        "resolved": 48
+        "resolved": 49
       },
-      "breadth": "specific",
+      "breadth": "sector",
       "candles": [
-        {
-          "c": 152.31,
-          "h": 153.23,
-          "l": 146.65,
-          "o": 147.08,
-          "t": "2026-11-30"
-        },
         {
           "c": 156.42,
           "h": 159.72,
@@ -1248,15 +1237,22 @@
           "c": 141.85,
           "h": 142.29,
           "l": 137.71,
-          "o": 138.65,
+          "o": 138.66,
           "t": "2026-12-28"
+        },
+        {
+          "c": 140.04,
+          "h": 143.15,
+          "l": 139.33,
+          "o": 141.85,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": 0.014104401186404991,
+      "daily_pct": -1.2760047511467487,
       "earnings_text": "No earnings soon",
       "factors": [
         {
-          "label": "RSI 47",
+          "label": "RSI 46",
           "lean": "neutral"
         },
         {
@@ -1268,7 +1264,7 @@
           "lean": "neg"
         },
         {
-          "label": "Stock-specific move",
+          "label": "Sector-wide dip",
           "lean": "pos"
         },
         {
@@ -1277,13 +1273,13 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": -14.298237252385718,
-      "monthly_pct": -4.838093007501041,
+      "ma50_pct": -14.631044876295293,
+      "monthly_pct": -6.795260377128552,
       "move_maturity": null,
-      "pct_below_52wk_high": 40.6133099575605,
-      "price": 141.85000610351562,
-      "read_line": "Nvidia is consolidating near its 50-day average on low volume amid geopolitical concerns about Taiwan, with technicals showing no clear directional bias.",
-      "rsi": 47.45674344049121,
+      "pct_below_52wk_high": 41.37108694405082,
+      "price": 140.0399932861328,
+      "read_line": "Nvidia is down sharply amid sector-wide weakness and competitive pressure from AMD and Google, while technical indicators show neutral momentum with below-average volume.",
+      "rsi": 46.18842625187105,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1294,8 +1290,8 @@
         "up": 1
       },
       "symbol": "NVDA",
-      "volume_ratio": 0.5311032879613146,
-      "weekly_pct": 0.446115902398208,
+      "volume_ratio": 0.4274734872827018,
+      "weekly_pct": -0.9898254603420368,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -1305,19 +1301,12 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 51.02040816326531,
+        "accuracy_pct": 52.083333333333336,
         "correct": 25,
-        "resolved": 49
+        "resolved": 48
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 413.73,
-          "h": 417.0,
-          "l": 404.11,
-          "o": 415.02,
-          "t": "2026-11-30"
-        },
         {
           "c": 424.46,
           "h": 425.66,
@@ -1448,15 +1437,22 @@
           "c": 385.83,
           "h": 391.25,
           "l": 379.78,
-          "o": 388.91,
+          "o": 389.03,
           "t": "2026-12-28"
+        },
+        {
+          "c": 384.76,
+          "h": 389.6,
+          "l": 382.97,
+          "o": 385.7,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -1.9541580240131282,
+      "daily_pct": -0.27731820850586464,
       "earnings_text": "No earnings soon",
       "factors": [
         {
-          "label": "RSI 52",
+          "label": "RSI 51",
           "lean": "neutral"
         },
         {
@@ -1477,17 +1473,17 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": 0.6242464897312298,
-      "monthly_pct": 1.4968095187480712,
+      "ma50_pct": 0.18821387150667115,
+      "monthly_pct": -3.80999755859375,
       "move_maturity": {
         "label": "Fresh",
         "score": 0,
-        "sentence": "Fresh signal \u2014 just turned positive today. Nothing here suggests the move has already run far. This looks early-stage based on positioning so far, not a prediction of what happens next."
+        "sentence": "Fresh signal \u2014 just turned positive yesterday. Nothing here suggests the move has already run far. This looks early-stage based on positioning so far, not a prediction of what happens next."
       },
-      "pct_below_52wk_high": 16.058225072642244,
-      "price": 385.8299865722656,
-      "read_line": "Tesla is declining modestly alongside the broader EV sector amid competition concerns, while bullish robotaxi infrastructure developments suggest longer-term upside potential.",
-      "rsi": 51.53801574542035,
+      "pct_below_52wk_high": 16.291010899058815,
+      "price": 384.760009765625,
+      "read_line": "Tesla is trading sideways with neutral momentum amid a sector-wide decline, while facing a safety probe expansion alongside speculation about potential strategic combinations.",
+      "rsi": 51.021334020729434,
       "rsi_label": "neutral",
       "signal": {
         "class": "bullish",
@@ -1498,8 +1494,8 @@
         "up": 2
       },
       "symbol": "TSLA",
-      "volume_ratio": 0.6442256178448315,
-      "weekly_pct": -1.9067958853988982,
+      "volume_ratio": 0.37156193206309795,
+      "weekly_pct": -1.7316234947466413,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -1515,13 +1511,6 @@
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 632.99,
-          "h": 641.36,
-          "l": 621.33,
-          "o": 630.35,
-          "t": "2026-11-30"
-        },
         {
           "c": 647.48,
           "h": 652.05,
@@ -1652,15 +1641,22 @@
           "c": 729.11,
           "h": 733.0,
           "l": 722.0,
-          "o": 726.67,
+          "o": 726.4,
           "t": "2026-12-28"
+        },
+        {
+          "c": 722.06,
+          "h": 728.45,
+          "l": 720.72,
+          "o": 726.22,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -1.0557924713617908,
+      "daily_pct": -0.9669306324983856,
       "earnings_text": "No earnings soon",
       "factors": [
         {
-          "label": "RSI 66",
+          "label": "RSI 63",
           "lean": "neutral"
         },
         {
@@ -1681,17 +1677,17 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": 12.454542153732087,
-      "monthly_pct": 19.639171721430714,
+      "ma50_pct": 11.321610132609395,
+      "monthly_pct": 14.889963202910359,
       "move_maturity": {
-        "label": "Extended",
-        "score": 2,
-        "sentence": "This move looks extended \u2014 up 20% this month. This reflects how far the move has already run and how long the signal has held \u2014 not a prediction of what happens next."
+        "label": "Fresh",
+        "score": 1,
+        "sentence": "Fresh signal \u2014 just turned positive yesterday, up 15% this month. This looks early-stage based on positioning so far, not a prediction of what happens next."
       },
-      "pct_below_52wk_high": 6.1629792972736555,
-      "price": 729.1099853515625,
-      "read_line": "META has rallied 30% since November amid sector-wide tech strength, though today's pullback and below-average volume suggest potential consolidation before the next move.",
-      "rsi": 65.744238062656,
+      "pct_below_52wk_high": 7.0703181950721685,
+      "price": 722.0599975585938,
+      "read_line": "META is trading slightly down amid broad AI-sector skepticism and lender concerns, though it remains 11% above its 50-day average on light volume.",
+      "rsi": 63.055036173834736,
       "rsi_label": "neutral",
       "signal": {
         "class": "bullish",
@@ -1702,8 +1698,8 @@
         "up": 2
       },
       "symbol": "META",
-      "volume_ratio": 0.6163655516523332,
-      "weekly_pct": 2.3369680915998488,
+      "volume_ratio": 0.2883733731118506,
+      "weekly_pct": -0.05951538174830088,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -1719,13 +1715,6 @@
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 322.31,
-          "h": 327.0,
-          "l": 322.17,
-          "o": 325.89,
-          "t": "2026-11-30"
-        },
         {
           "c": 324.11,
           "h": 326.1,
@@ -1858,13 +1847,20 @@
           "l": 309.75,
           "o": 310.37,
           "t": "2026-12-28"
+        },
+        {
+          "c": 311.34,
+          "h": 312.37,
+          "l": 310.58,
+          "o": 310.96,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -0.02567787231641252,
+      "daily_pct": -0.02569426703281487,
       "earnings_text": "No earnings soon",
       "factors": [
         {
-          "label": "RSI 49",
+          "label": "RSI 48",
           "lean": "neutral"
         },
         {
@@ -1885,13 +1881,13 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": -3.879448263239909,
-      "monthly_pct": -1.6796037667059516,
+      "ma50_pct": -3.735498834652891,
+      "monthly_pct": -3.5979673720061314,
       "move_maturity": null,
-      "pct_below_52wk_high": 14.296055301434068,
-      "price": 311.4200134277344,
-      "read_line": "JPM is flat today within a modest weekly gain, trading slightly below its 50-day average on light volume amid sector-wide movement unrelated to company fundamentals.",
-      "rsi": 48.57475698413425,
+      "pct_below_52wk_high": 14.318076301842575,
+      "price": 311.3399963378906,
+      "read_line": "JPM is trading slightly below its 50-day average on sector-wide weakness with neutral momentum and below-average volume.",
+      "rsi": 48.48441124267637,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1902,8 +1898,8 @@
         "up": 1
       },
       "symbol": "JPM",
-      "volume_ratio": 0.4845904129183043,
-      "weekly_pct": 2.363344240134601,
+      "volume_ratio": 0.25175102054967186,
+      "weekly_pct": 1.7683796265908431,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -1919,13 +1915,6 @@
       },
       "breadth": "specific",
       "candles": [
-        {
-          "c": 270.96,
-          "h": 276.59,
-          "l": 270.71,
-          "o": 276.51,
-          "t": "2026-11-30"
-        },
         {
           "c": 265.81,
           "h": 273.11,
@@ -2058,9 +2047,16 @@
           "l": 257.71,
           "o": 258.11,
           "t": "2026-12-28"
+        },
+        {
+          "c": 259.51,
+          "h": 259.66,
+          "l": 257.77,
+          "o": 258.19,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": 0.5315002581017916,
+      "daily_pct": 0.1447150051842078,
       "earnings_text": "No earnings soon",
       "factors": [
         {
@@ -2085,13 +2081,13 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": -2.804264745256754,
-      "monthly_pct": -5.40629240950726,
+      "ma50_pct": -2.701658517903198,
+      "monthly_pct": -5.809228091722648,
       "move_maturity": null,
-      "pct_below_52wk_high": 8.863609872454571,
-      "price": 259.1300048828125,
-      "read_line": "J&J completed an ophthalmology acquisition while trading slightly below its 50-day average on modest volume and neutral momentum.",
-      "rsi": 45.60005232251677,
+      "pct_below_52wk_high": 8.731721840756794,
+      "price": 259.5050048828125,
+      "read_line": "JNJ trades near its 50-day average with neutral momentum while resolving a major talc liability and pursuing growth opportunities.",
+      "rsi": 46.283152001471024,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2102,8 +2098,8 @@
         "up": 1
       },
       "symbol": "JNJ",
-      "volume_ratio": 0.5053340360569933,
-      "weekly_pct": 1.975524088152098,
+      "volume_ratio": 0.2473843576025713,
+      "weekly_pct": 1.9946595736055026,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -2119,13 +2115,6 @@
       },
       "breadth": "sector",
       "candles": [
-        {
-          "c": 730.54,
-          "h": 733.35,
-          "l": 726.46,
-          "o": 729.45,
-          "t": "2026-11-30"
-        },
         {
           "c": 736.65,
           "h": 737.83,
@@ -2258,13 +2247,20 @@
           "l": 734.78,
           "o": 736.55,
           "t": "2026-12-28"
+        },
+        {
+          "c": 736.31,
+          "h": 738.67,
+          "l": 734.55,
+          "o": 737.67,
+          "t": "2026-12-29"
         }
       ],
-      "daily_pct": -0.2228987507181771,
+      "daily_pct": -0.3073656948514965,
       "earnings_text": "No earnings soon",
       "factors": [
         {
-          "label": "RSI 57",
+          "label": "RSI 55",
           "lean": "neutral"
         },
         {
@@ -2285,17 +2281,17 @@
         }
       ],
       "flagged": false,
-      "ma50_pct": 0.37324955716565517,
-      "monthly_pct": 3.388861861678668,
+      "ma50_pct": 0.1313057410033786,
+      "monthly_pct": 1.4266332392159857,
       "move_maturity": {
         "label": "Fresh",
-        "score": 1,
-        "sentence": "Fresh signal \u2014 just turned positive today, only 4.9% below its 52-week high. This looks early-stage based on positioning so far, not a prediction of what happens next."
+        "score": 0,
+        "sentence": "Fresh signal \u2014 just turned positive yesterday. Nothing here suggests the move has already run far. This looks early-stage based on positioning so far, not a prediction of what happens next."
       },
-      "pct_below_52wk_high": 4.890581169885083,
-      "price": 738.5800170898438,
-      "read_line": "SPY is flat today amid broad market steadiness, with headlines speculating on geopolitical impacts despite historical precedent suggesting limited stock effects.",
-      "rsi": 56.577159196545914,
+      "pct_below_52wk_high": 5.182914895941486,
+      "price": 736.3098754882812,
+      "read_line": "SPY is flat with thin volume amid a sector-wide move, while market narratives highlight divergent stock performance across industrials, tech, and healthcare.",
+      "rsi": 55.27287338567619,
       "rsi_label": "neutral",
       "signal": {
         "class": "bullish",
@@ -2306,8 +2302,8 @@
         "up": 2
       },
       "symbol": "SPY",
-      "volume_ratio": 0.715633567361092,
-      "weekly_pct": 1.5383772413778058,
+      "volume_ratio": 0.45059831007944245,
+      "weekly_pct": 0.660290800636285,
       "weighted_signal": {
         "class": "bullish",
         "icon": "\u25b2",
@@ -2318,8 +2314,8 @@
   ],
   "tickers_tracked": 10,
   "watchlist_health": {
-    "avg_weekly_pct": 1.746002183681809,
-    "green_count": 9,
+    "avg_weekly_pct": 0.29012629052597005,
+    "green_count": 6,
     "total": 10
   }
 }
