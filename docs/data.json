@@ -180,8 +180,8 @@
     "move_maturity": null,
     "pct_below_52wk_high": 43.543918434191184,
     "price": 134.85000610351562,
-    "read_line": "NVDA is down moderately on sector weakness with neutral momentum and below-average volume, while media debates its relative positioning within mega-cap tech.",
-    "rsi": 42.57651962564769,
+    "read_line": "NVDA is down moderately on sector weakness with neutral momentum, while analysts remain bullish on long-term forecasts despite predictions of potential 2027 guidance cuts.",
+    "rsi": 42.57651963725135,
     "rsi_label": "neutral",
     "signal": {
       "class": "mixed",
@@ -202,7 +202,7 @@
     }
   },
   "flagged": [],
-  "generated_at": "2027-01-01T20:45:33.750912+00:00",
+  "generated_at": "2027-01-02T01:43:02.116847+00:00",
   "market_overview": [
     {
       "daily_pct": -0.8497707448512748,
@@ -247,7 +247,7 @@
       "symbol": "XLE"
     }
   ],
-  "next_sync_at": "2027-01-01T21:00:33.750912+00:00",
+  "next_sync_at": "2027-01-02T01:58:02.116847+00:00",
   "notable_movers": [
     {
       "daily_pct": -2.9792565913298223,
@@ -474,8 +474,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 5.915663933499021,
       "price": 337.3299865722656,
-      "read_line": "Apple is consolidating after underperforming peers in 2026, with modest weakness amid sector-wide pullback and neutral technicals, while analysts debate its AI narrative versus installed-base monetization strength.",
-      "rsi": 44.104692187699015,
+      "read_line": "Apple is down modestly on sector weakness with neutral momentum, while analysts debate whether its valuation justifies concerns about memory costs versus its dominant device ecosystem position.",
+      "rsi": 44.104692187706384,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -674,8 +674,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 17.56145838720077,
       "price": 457.30999755859375,
-      "read_line": "MSFT is down modestly on sector-wide weakness while trading below its 50-day average on light volume, amid broader market skepticism about AI valuations.",
-      "rsi": 45.24314755243696,
+      "read_line": "Microsoft is down modestly amid sector-wide weakness with neutral momentum, while market debate centers on AI concentration risk versus its diversified platform advantages.",
+      "rsi": 45.24314755101023,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -872,10 +872,10 @@
       "ma50_pct": -2.2671874603914777,
       "monthly_pct": -6.171427733673462,
       "move_maturity": null,
-      "pct_below_52wk_high": 30.004437761177964,
+      "pct_below_52wk_high": 30.004443077343723,
       "price": 281.25,
-      "read_line": "Google is down modestly amid sector-wide weakness with neutral momentum, while media debate continues around AI cloud competition and relative valuation versus peers.",
-      "rsi": 46.74779485662342,
+      "read_line": "GOOGL is down modestly on sector-wide weakness with neutral technicals, while debate continues over its AI cloud competitiveness versus Oracle.",
+      "rsi": 46.74779484943805,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -897,9 +897,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 35.55555555555556,
+        "accuracy_pct": 36.36363636363637,
         "correct": 16,
-        "resolved": 45
+        "resolved": 44
       },
       "breadth": "sector",
       "candles": [
@@ -1074,11 +1074,11 @@
       "move_maturity": {
         "label": "Extended",
         "score": 2,
-        "sentence": "This move looks extended \u2014 only 4.9% below its 52-week high, this signal has held positive for 4 days. This reflects how far the move has already run and how long the signal has held \u2014 not a prediction of what happens next."
+        "sentence": "This move looks extended \u2014 only 4.9% below its 52-week high, this signal has held positive for 5 days. This reflects how far the move has already run and how long the signal has held \u2014 not a prediction of what happens next."
       },
       "pct_below_52wk_high": 4.929230526562017,
       "price": 270.0199890136719,
-      "read_line": "Amazon is consolidating after underperforming peers in 2026, with neutral technicals and sector-wide weakness, while analysts debate its 2027 outlook.",
+      "read_line": "Amazon is trading near its 50-day average with neutral momentum amid sector-wide weakness, while analysts debate its 2027 outlook.",
       "rsi": 57.92334702609771,
       "rsi_label": "neutral",
       "signal": {
@@ -1278,8 +1278,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 43.543918434191184,
       "price": 134.85000610351562,
-      "read_line": "NVDA is down moderately on sector weakness with neutral momentum and below-average volume, while media debates its relative positioning within mega-cap tech.",
-      "rsi": 42.57651962564769,
+      "read_line": "NVDA is down moderately on sector weakness with neutral momentum, while analysts remain bullish on long-term forecasts despite predictions of potential 2027 guidance cuts.",
+      "rsi": 42.57651963725135,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -1301,9 +1301,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 53.333333333333336,
-        "correct": 24,
-        "resolved": 45
+        "accuracy_pct": 52.27272727272727,
+        "correct": 23,
+        "resolved": 44
       },
       "breadth": "specific",
       "candles": [
@@ -1478,11 +1478,11 @@
       "move_maturity": {
         "label": "Fresh",
         "score": 0,
-        "sentence": "Fresh signal \u2014 just turned positive yesterday. Nothing here suggests the move has already run far. This looks early-stage based on positioning so far, not a prediction of what happens next."
+        "sentence": "Hasn't moved much yet. Nothing here suggests the move has already run far. This looks early-stage based on positioning so far, not a prediction of what happens next."
       },
       "pct_below_52wk_high": 13.655992507731082,
       "price": 389.989990234375,
-      "read_line": "Tesla is consolidating near its 50-day average after a difficult 2026, with neutral technicals and stock-specific pressure amid uncertainty about upcoming corporate actions.",
+      "read_line": "Tesla is consolidating after a weak 2026 with neutral technicals, while anticipation builds around an upcoming company action not seen in three years.",
       "rsi": 53.54413251871097,
       "rsi_label": "neutral",
       "signal": {
@@ -1682,12 +1682,12 @@
       "move_maturity": {
         "label": "Extended",
         "score": 2,
-        "sentence": "This move looks extended \u2014 up 9% this month, this signal has held positive for 4 days. This reflects how far the move has already run and how long the signal has held \u2014 not a prediction of what happens next."
+        "sentence": "This move looks extended \u2014 up 9% this month, this signal has held positive for 5 days. This reflects how far the move has already run and how long the signal has held \u2014 not a prediction of what happens next."
       },
       "pct_below_52wk_high": 9.506622936891373,
       "price": 703.1300048828125,
-      "read_line": "Meta is down modestly amid sector-wide weakness while facing regulatory scrutiny on AI, though it remains elevated versus its 50-day average.",
-      "rsi": 56.33561184253012,
+      "read_line": "Meta is consolidating near recent highs with neutral momentum amid sector-wide weakness, while analysts debate its 2027 valuation prospects amid AI and legal uncertainties.",
+      "rsi": 56.335611836546654,
       "rsi_label": "neutral",
       "signal": {
         "class": "bullish",
@@ -1709,9 +1709,9 @@
     },
     {
       "accuracy": {
-        "accuracy_pct": 33.33333333333333,
+        "accuracy_pct": 34.04255319148936,
         "correct": 16,
-        "resolved": 48
+        "resolved": 47
       },
       "breadth": "sector",
       "candles": [
@@ -1887,7 +1887,7 @@
       "pct_below_52wk_high": 15.983055419685666,
       "price": 305.2900085449219,
       "read_line": "JPM is down moderately on light volume amid broader sector weakness, trading below its 50-day average ahead of earnings in two weeks.",
-      "rsi": 41.91186898004362,
+      "rsi": 41.91186898182689,
       "rsi_label": "neutral",
       "signal": {
         "class": "bearish",
@@ -2086,8 +2086,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 9.581083770151617,
       "price": 257.0899963378906,
-      "read_line": "J&J is trading slightly below its 50-day average with neutral momentum while the broader healthcare sector softens, though its strong balance sheet provides financial flexibility.",
-      "rsi": 42.58897869804087,
+      "read_line": "J&J is consolidating near its 50-day average amid sector-wide weakness, with balanced sentiment weighing talc liability affordability against dividend stability concerns.",
+      "rsi": 42.58897870259891,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
@@ -2286,8 +2286,8 @@
       "move_maturity": null,
       "pct_below_52wk_high": 6.844078461825038,
       "price": 723.4099731445312,
-      "read_line": "SPY is down modestly on sector-wide weakness with neutral momentum, while market commentary debates valuation and timing amid mixed asset-class performance.",
-      "rsi": 48.22021054052181,
+      "read_line": "SPY is down modestly on neutral technicals amid a broad sector pullback, while headlines highlight past investment successes that may be fueling reflection on current market valuations.",
+      "rsi": 48.220210540434756,
       "rsi_label": "neutral",
       "signal": {
         "class": "mixed",
